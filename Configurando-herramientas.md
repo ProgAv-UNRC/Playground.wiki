@@ -33,4 +33,6 @@ sudo apt-get update
 
 ### Instalación en macOS
 
-**UNDER CONSTRUCTION**
+macOS (x86-64)
+ghc-9.2.2-x86_64-apple-darwin.tar.xz (170.1 MB)
+This is a distribution for Mac OS X, 10.7 or later. The package requires the command line tools package of Xcode 4 or XCode 5 to be installed. You can find Xcode at http://developer.apple.com/.
