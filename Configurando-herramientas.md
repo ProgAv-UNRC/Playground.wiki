@@ -29,10 +29,14 @@ sudo apt-get update
 
 ### Instalación en Windows
 
-**UNDER CONSTRUCTION**
+En Windows pueden instalar el siguiente [binario*](https://www.haskell.org/ghc/download_ghc_9_2_2.html#windows64).
+
+_*: deberían usar el primer link_
 
 ### Instalación en macOS
 
-macOS (x86-64)
-ghc-9.2.2-x86_64-apple-darwin.tar.xz (170.1 MB)
-This is a distribution for Mac OS X, 10.7 or later. The package requires the command line tools package of Xcode 4 or XCode 5 to be installed. You can find Xcode at http://developer.apple.com/.
+En Mac OS X pueden instalar el [binario (Mac OS X 10.7+)](https://www.haskell.org/ghc/download_ghc_9_2_2.html#macosx_x86_64), o pueden utilizar alguno de los siguientes administradores de paquetes como [MacPorts](https://www.macports.org/) o [Homebrew](https://brew.sh/) y luego ver como instalar ghc desde esos administradores. El binario anterior requiere instalar el paquete de herramientas de terminal de [Xcode 4 o Xcode 5](http://developer.apple.com/).
+
+### GHCup (instalador multiplataforma)
+
+[GHCup](https://www.haskell.org/ghcup/#) es un instalador disponible para todas las plataformas anteriores (Windows, Linux, MacOSX, FreeBSD, y WSL2*). Es una buena opción que incluye la posibilidad de instalar GHC, HLS (un server para poder conectar distintos editores para tener características como autocompletado y detección de errores, para esta materia no es necesario), Cabal, y Stack, dos manejadores de dependencias que para esta materia no van a ser necesarios.
