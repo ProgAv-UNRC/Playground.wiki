@@ -62,3 +62,24 @@ En Windows pueden seguir las [instrucciones en esta página](https://git-scm.com
 ### Instalación en macOS
 
 Para Mac OS X pueden seguir las [instrucciones en esta página](https://git-scm.com/download/mac).
+
+## Dafny
+
+Dafny es un lenguaje desarrollado por el grupo _RiSE_ de _Microsoft_. Dafny es un lenguaje multi-paradigma que toma inspiración y características de diversos lenguajes, ofreciendo entre las mismas a: _herencia de clases y características_; _tipos de datos inductivos_ que pueden tener métodos asociados y son apropiados para _pattern matching_; _tipos de datos inductivos con evaluación perezosa_, estos permiten definir valores potencialmente infinitos (por ejemplo: una lista de 1s que no tiene un tamaño definido); _tipos restringidos por predicados_, dado un tipo `A`, es posible definir un tipo `B` como `B = {x : A | P(x)}` que significa _B es el conjunto de todos los valores en A tal que se cumple el predicado P para cada uno de ellos_, un ejemplo son los naturales definidos como `Nat = {x : Int | x >= 0}`; _lambdas_, que representan funciones anónimas, ej.: `\x, y -> x + y` como la función anónima que suma dos valores; y finalmente _estructuras de datos mutables e inmutables_, como conjuntos, listas, etc.
+
+A su vez, y la característica de interés para esta materia, es que Dafny soporta no solamente escribir especificaciones formales junto al código de los programas, sino que además soporta verificación automática de las mismas.
+
+A continuación se muestra un ejemplo de una función que calcula el valor absoluto _Abs_ con su especificación asociada.
+
+![vs-code-dafny-2 0 0-demo](https://user-images.githubusercontent.com/3601079/140799975-f3ac0925-10d9-4c14-b1a9-cd449854c6ae.gif)
+
+_Este ejemplo fue sacado del [repositorio GitHub de Dafny](https://github.com/dafny-lang/dafny)._
+
+### Instalación en Linux/Unix
+*próximamente*
+
+### Instalación en Windows
+*próximamente*
+
+### Instalación en macOS
+*próximamente*
