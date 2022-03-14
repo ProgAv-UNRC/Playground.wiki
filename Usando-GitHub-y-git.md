@@ -44,3 +44,20 @@ Si utilizan el URL marcado como _SSH_, el comando para clonar va a ser:
 git clone git@github.com:EstructurasUNRC/Playground.git
 ```
 
+En este caso, git no va a pedir usuario y contraseña, sino que va a buscar una clave ssh privada que se corresponda con la clave ssh pública que tienen en su cuenta de GitHub. Como aún no han configurado ninguna, [el siguiente paso es hacerlo](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).
+
+Las instrucciones, si bien descritas en el link anterior, son:
+
+En la terminal, ejecutar `ssh-keygen -t ed25519 -C "your_email@example.com"`, alternativamente, pueden usar `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"` si tienen un problema con el algoritmo usado por el primer comando.
+
+Cuando sea necesario definir el archivo donde van a guardar la clave pueden no escribir nada y el archivo se va a guardar en la ruta por defecto (revisar link), o pueden dar un nombre y una ruta particular (se recomienda solo cambiar el nombre, manteniendo el resto de la ruta usada por defecto). Finalmente van a tener con dos archivo para la ruta elegida: _ruta_, la clave privada; y _ruta.pub_, la clave pública.
+
+Ahora necesitan iniciar el agente ssh mediante el comando `eval "$(ssh-agent -s)"`. Este paso puede variar según el OS, revisen el link anterior que ofrece más información.
+
+Luego van a agregar la clave generada al agente usando el comando `ssh-add <ruta clave privada>` por ejemplo `ssh-add ~/.ssh/id_ed25519`.
+
+Para terminar van a tener que copiar la clave pública en su cuenta de GitHub, primer van a tener que abrir la clave pública `~/.ssh/id_ed25519.pub` (siguiendo el ejemplo anterior). Pueden usar _cat_ en la terminal si están en Linux/Unix, _nano_ en la terminal de Mac OS X, o algún editor de texto, se recomienda uno que muestre el texto verbatim, [Notepad++](https://notepad-plus-plus.org/) es una muy buena opción para Windows, gedit es una buena opción particularmente en _Ubuntu_, y [Atom](https://atom.io/) es una buena opción multiplataforma. Con la clave pública copiada van a ir a su cuenta de GitHub _Settings -> SSH and GPG keys_ y van a crear una nueva clave ssh, dándole un nombre significativo como _ubuntu@notebook_ y copiando la clave pública en el campo correspondiente.
+
+***
+![Screenshot from 2022-03-14 19-23-40](https://user-images.githubusercontent.com/4238210/158270980-7aed5fc0-6c3a-4661-a28e-1a8f56ea7328.png)
+***
