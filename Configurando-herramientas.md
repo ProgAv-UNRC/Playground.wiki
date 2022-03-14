@@ -83,3 +83,13 @@ _Este ejemplo fue sacado del [repositorio GitHub de Dafny](https://github.com/da
 
 ### Instalación en macOS
 *próximamente*
+
+## OpenSSH
+
+Una de las dos opciones para trabajar con repositorios remotos en GitHub usando git, es mediante el protocolo ssh junto al uso de claves públicas y privadas. Esto es completamente opcional y se puede usar otra alternativa que, quizás no tan conveniente, funciona bien y no requiere instalar herramientas extra.
+
+En Linux/Unix o al menos las distros más conocidas, el cliente ssh viene ya instalado. Para Mac OS X, el cliente ssh también viene instalado por defecto.
+
+### Instalación en Windows
+
+En Windows 10 y 11, OpenSSH (tanto el cliente como el server) es una característica opcional que puede ser instalada fácilmente sin tener que descargar una aplicación aparte. Las instrucciones para hacerlo está en [este link](https://docs.microsoft.com/en-us/windows-server/administration/openssh/openssh_install_firstuse), se sugiere seguir las instrucciones relacionadas a la instalación mediante _Windows Settings_.
