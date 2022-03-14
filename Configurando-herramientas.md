@@ -27,6 +27,8 @@ sudo add-apt-repository ppa:hvr/ghc
 sudo apt-get update
 ```
 
+_Nota: este repositorio parece funcionar para versiones de Ubuntu 16-20.xx pero para Ubuntu 21.xx no parece funcionar. De todas formas, el repositorio por defecto que viene en Ubuntu tiene una versión razonablemente actualizada._
+
 ### Instalación en Windows
 
 En Windows pueden instalar el siguiente [binario*](https://www.haskell.org/ghc/download_ghc_9_2_2.html#windows64).
