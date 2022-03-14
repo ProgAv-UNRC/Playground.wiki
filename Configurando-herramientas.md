@@ -40,3 +40,23 @@ En Mac OS X pueden instalar el [binario (Mac OS X 10.7+)](https://www.haskell.or
 ### GHCup (instalador multiplataforma)
 
 [GHCup](https://www.haskell.org/ghcup/#) es un instalador disponible para todas las plataformas anteriores (Windows, Linux, MacOSX, FreeBSD, y WSL2*). Es una buena opción que incluye la posibilidad de instalar GHC, HLS (un server para poder conectar distintos editores para tener características como autocompletado y detección de errores, para esta materia no es necesario), Cabal, y Stack, dos manejadores de dependencias que para esta materia no van a ser necesarios.
+
+## GIT
+
+Git es una herramienta de código abierto para control de versiones, siguiendo un modelo distribuido (al contrario de herramientas como SVN que siguen un modelo cliente-servidor) y descentralizado. Al trabajar con Git se tienen repositorios locales que _pueden_ usar un repositorio remoto para sincronizar los cambios. En general, lo más común es tener algún repositorio remoto, en esta materia vamos a utilizar GitHub como repositorio remoto.
+
+### Instalación en Linux/Unix
+
+En Linux/Unix deberían poder utilizar el manejador de paquetes por defecto, `apt` o `snap` para distros basadas en _Debian_, `pacman` para distros basadas en _Arch_, entre otros. Por ejemplo, en _Ubuntu_ pueden utilizar:
+
+```
+sudo apt install git
+```
+
+### Instalación en Windows
+
+En Windows pueden seguir las [instrucciones en esta página](https://git-scm.com/download/win); [pueden instalar Git para] Windows(https://gitforwindows.org/); y otra opción es usar [SmartGit](https://www.syntevo.com/smartgit/) que es gratis para el ámbito educativo.
+
+### Instalación en macOS
+
+Para Mac OS X pueden seguir las [instrucciones en esta página](https://git-scm.com/download/mac).
