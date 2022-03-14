@@ -57,7 +57,7 @@ sudo apt install git
 
 ### Instalación en Windows
 
-En Windows pueden seguir las [instrucciones en esta página](https://git-scm.com/download/win); [pueden instalar Git para] Windows(https://gitforwindows.org/); y otra opción es usar [SmartGit](https://www.syntevo.com/smartgit/) que es gratis para el ámbito educativo.
+En Windows pueden seguir las [instrucciones en esta página](https://git-scm.com/download/win); pueden instalar [Git para Windows](https://gitforwindows.org/); y otra opción es usar [SmartGit](https://www.syntevo.com/smartgit/) que es gratis para el ámbito educativo.
 
 ### Instalación en macOS
 
