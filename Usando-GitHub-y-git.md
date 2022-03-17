@@ -50,7 +50,7 @@ Las instrucciones, si bien descritas en el link anterior, son:
 
 En la terminal, ejecutar `ssh-keygen -t ed25519 -C "your_email@example.com"`, alternativamente, pueden usar `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"` si tienen un problema con el algoritmo usado por el primer comando.
 
-Cuando sea necesario definir el archivo donde van a guardar la clave pueden no escribir nada y el archivo se va a guardar en la ruta por defecto (revisar link), o pueden dar un nombre y una ruta particular (se recomienda solo cambiar el nombre, manteniendo el resto de la ruta usada por defecto). Finalmente van a tener con dos archivo para la ruta elegida: _ruta_, la clave privada; y _ruta.pub_, la clave pública.
+Cuando sea necesario definir el archivo donde van a guardar la clave pueden no escribir nada y el archivo se va a guardar en la ruta por defecto (revisar link), o pueden dar un nombre y una ruta particular (se recomienda solo cambiar el nombre, manteniendo el resto de la ruta usada por defecto). Finalmente van a tener con dos archivos para la ruta elegida: _ruta_, la clave privada; y _ruta.pub_, la clave pública.
 
 Ahora necesitan iniciar el agente ssh mediante el comando `eval "$(ssh-agent -s)"`. Este paso puede variar según el OS, revisen el link anterior que ofrece más información.
 
