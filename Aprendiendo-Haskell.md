@@ -160,13 +160,32 @@ A continuación veremos algunos ejemplos de listas por comprensión.
 
 
 Una lista con los valores 1, 2, y 3
+
 ```
 unoDosTres :: [Int]
 unoDosTres = [ x | x <- [1,2,3]] -- la expresión es solo un nombre (x), y los valores que toma x vienen de la lista [1,2,3]
 ```
 
+
 Una lista con los números pares del 1 al 10
+
 ```
 paresDelUnoAlDiez :: [Int]
 paresDelUnoAlDiez = [ x | x <- [1..10], x `mod` 2 == 0] -- La lista [1..10] define una lista que va del 1 al 10; y `mod` permite utilizar la función mod de manera infija.
+```
+
+
+Una lista cuyos valores son el triple de los valores de otra lista
+
+```
+triplicarDelUnoAlDiez :: [Int]
+triplicarDelUnoAlDiez = [ x * 3 | x <- [1..10]]
+```
+
+
+Una función que dada una lista y una función unaria, ambas sobre enteros, retorna una lista donde se aplicó la función a cada elemento de la original.
+
+```
+aplicarFuncionUnariaAEnteros :: [Int] -> (Int -> Int) -> [Int]
+aplicarFuncionUnariaAEnteros lista fun = [ (fun x) | x <- lista]
 ```
