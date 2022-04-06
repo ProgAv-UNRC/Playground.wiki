@@ -160,13 +160,13 @@ A continuación veremos algunos ejemplos de listas por comprensión.
 
 
 Una lista con los valores 1, 2, y 3
-
+```
 unoDosTres :: [Int]
 unoDosTres = [ x | x <- [1,2,3]] -- la expresión es solo un nombre (x), y los valores que toma x vienen de la lista [1,2,3]
-
+```
 
 Una lista con los números pares del 1 al 10
-
+```
 paresDelUnoAlDiez :: [Int]
 paresDelUnoAlDiez = [ x | x <- [1..10], x `mod` 2 == 0] -- La lista [1..10] define una lista que va del 1 al 10; y `mod` permite utilizar la función mod de manera infija.
-
+```
