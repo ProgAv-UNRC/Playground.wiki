@@ -75,14 +75,62 @@ A continuación se muestra un ejemplo de una función que calcula el valor absol
 
 _Este ejemplo fue sacado del [repositorio GitHub de Dafny](https://github.com/dafny-lang/dafny)._
 
+### Instalación de Dafny como extensión de Visual Studio Code
+
+La instalación de Dafny como extensión de Visual Studio Code es simple, requiere ir a la sección de extensiones, buscar dafny, e instalar la extensión.
+
+![dafnyvsc_install](https://user-images.githubusercontent.com/4238210/170554583-89a86aa7-3bc1-4fb4-a393-229898e5a65f.gif)
+
 ### Instalación en Linux/Unix
-*próximamente*
+
+Las instrucciones se dan en el contexto de Ubuntu, para otras distros se pueden utilizar las páginas provistas para buscar los cambios necesarios.
+
+#### Instalar .NET (necesario para tanto la versión de VSC como la versión por terminal)
+
+En esta página web están las [instrucciones para instalar .NET](https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu) en distintas versiones de Ubuntu. Solo es necesaria la instalación de las librerías de Runtime.
+
+#### Visual Studio Code
+
+1. Descargar el instalador `.deb` desde la [página web de Visual Studio Code](https://code.visualstudio.com/).
+2. Instalar Visual Studio Code utilizando el archivo `.deb` descargado:
+   1. Mediante el instalador de software: click derecho en el archivo `.deb` -> "abrir con" -> Software Install.
+   2. Por terminal:
+```
+        sudo dpkg -i /absolute/path/to/deb/file
+        sudo apt-get install -f
+```
+
+#### Versión por terminal
+
+Siga las [instrucciones para la instalación de Dafny para su uso por terminal](https://github.com/dafny-lang/dafny/wiki/INSTALL#linux-binary).
 
 ### Instalación en Windows
-*próximamente*
+
+#### Instalar .NET (necesario para tanto la versión de VSC como la versión por terminal)
+
+En esta página web están las [instrucciones para instalar .NET](https://docs.microsoft.com/en-us/dotnet/core/install/windows?tabs=net60) en distintas versiones de Windows. Solo es necesaria la instalación de las librerías de Runtime.
+
+#### Visual Studio Code con extensión
+
+En Windows pueden descargar el [instalador para Visual Studio Code](https://code.visualstudio.com/).
+
+#### Versión por terminal
+
+Siga las [instrucciones para la instalación de Dafny para su uso por terminal](https://github.com/dafny-lang/dafny/wiki/INSTALL#windows-binary).
 
 ### Instalación en macOS
-*próximamente*
+
+#### Instalar .NET (necesario para tanto la versión de VSC como la versión por terminal)
+
+En esta página web están las [instrucciones para instalar .NET](https://docs.microsoft.com/en-us/dotnet/core/install/macos) en distintas versiones de macOS (10.15+). Solo es necesaria la instalación de las librerías de Runtime.
+
+#### Visual Studio Code con extensión
+
+En macOS pueden descargar el [instalador para Visual Studio Code](https://code.visualstudio.com/).
+
+#### Versión por terminal
+
+Siga las [instrucciones para la instalación de Dafny para su uso por terminal](https://github.com/dafny-lang/dafny/wiki/INSTALL#mac-binary).
 
 ## OpenSSH
 
