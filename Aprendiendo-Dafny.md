@@ -12,7 +12,8 @@ Para más información pueden referirse a la [guía de _Dafny_](https://github.c
 
 En conjunto con la guía anterior, tienen documentación extra refiriéndose a:
 
-* **Guía de usuario** esta es una guía en detalle del lenguaje y el uso de _Dafny_ desde terminal y como extensión en _Visual Studio Code_.
+* **[Guía de usuario](https://github.com/dafny-lang/dafny/blob/master/docs/DafnyRef/UserGuide.md)** esta es una guía en detalle del lenguaje y el uso de _Dafny_ desde terminal y como extensión en _Visual Studio Code_.
+
 //TODO: completar
 
 ## Métodos y especificaciones
