@@ -71,13 +71,12 @@ WHILE_SPECS -> invariant <BOOL_EXPR>
 ```
 
 Los tipos incluyen: `int`,`nat`,`bool`,`array<TIPO>`,`array?<TIPO>`. un `array?<int>` indica un arreglo que puede ser `null`.
-El `return` puede usarse para detener la ejecución en un punto, no es necesario retornar, el último valor que adquieren las variables de retorno va a ser el "retorno" del método.
+El `return` puede usarse para detener la ejecución en un punto, no es necesario retornar, el último valor que adquieren las variables de retorno va a ser el "retorno" del método. El uso de `reads VAR` hace referencia a que se puede acceder a una variable para leer su contenido, esto se usa para arreglos donde es necesario acceso a componentes internos del arreglo (los elementos).
 
 Un ejemplo de un método _Dafny_ es:
 
 ```
 method sumArray(a:array<int>) returns (r:int)
-    requires a != null
     ensures r == sum(a,0,a.Length)
 {
     r := 0;
@@ -97,7 +96,44 @@ method sumArray(a:array<int>) returns (r:int)
 
 ## Funciones y predicados
 
-//TODO
+Las funciones y los predicados permiten abstraer especificaciones complejas, ambos son considerados declaraciones "fantasmas" o "ghost" en el sentido de que son auxiliares a las especificaciones o no forman parte del programa.
+
+Las funciones se diferencian de los métodos en que retornan un valor y permiten recursion. Los predicados abstraen expresiones booleanas.
+
+La gramática para una función es la siguiente, para simplificar se van a reutilizar definiciones en la gramática para métodos:
+
+```
+FUNCION -> function NOMBRE([TIPOS]):<tipo>
+           [decreases <expresión de tipo entero>]
+           [SPECS]
+           BLOQUE_FUNCION
+BLOQUE_FUNCTION -> {
+                       SENTENCIA_FUNCION
+                   }
+SENTENCIA_FUNCION -> ASIGNACION
+SENTENCIA_FUNCION -> DECLARACION_VARIABLE
+SENTENCIA_FUNCION -> ACCESO_ARREGLO := <una expresión del tipo de los elementos del arreglo>
+SENTENCIA_FUNCION -> EXPRESION
+EXPRESION -> <expresión del mismo tipo que el retorno de la función, incluye llamadas a funciones>
+EXPRESION -> IF_EXPRESION
+IF_EXPRESION -> if BOOL_EXPR then EXPRESION else EXPRESION
+```
+
+Un ejemplo de una función en _Dafny_ es:
+
+```
+function sum(a:array<int>,i:nat,j:nat):int
+    decreases j-i
+    reads a
+    requires 0 <= i <= j 
+    requires 0 <= j <= a.Length
+{
+    if j == 0 || i>=j  then 0
+    else  a[i] + sum(a,i+1,j) 
+}
+```
+
+//TODO: predicados
 
 ## Verificando un programa
 
