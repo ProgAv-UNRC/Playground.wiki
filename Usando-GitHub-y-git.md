@@ -61,3 +61,31 @@ Para terminar van a tener que copiar la clave pública en su cuenta de GitHub, p
 ***
 ![Screenshot from 2022-03-14 19-23-40](https://user-images.githubusercontent.com/4238210/158270980-7aed5fc0-6c3a-4661-a28e-1a8f56ea7328.png)
 ***
+
+# Git
+
+A continuación se presenta una breve y muy simple guía de comandos básicos de git suponiendo un repositorio existente, esto es, o bien se creo un repositorio mediante `git init` o se clonó un repositorio mediante el comando `git clone`.
+
+## Estructura de un repositorio (local)
+
+Un repositorio local tiene 3 partes:
+
+ * El área de trabajo, donde tienen los archivos y realizan modificaciones.
+ * El área de cambios o "staging area", donde están los cambios que se van a "commitear".
+ * El repositorio local, este repositorio es luego sincronizado con el repositorio remoto (por ejemplo en GitHub).
+
+Para ver el estado del repositorio local pueden ejecutar el comando `git status` que va a mostrar que archivos hay en el área de trabajo, cuantos en el "staging area", y cuantas modificaciones han hecho en el repositorio local que aún no han sido sincronizadas con el repositorio remoto.
+
+## Pasos usuales de trabajo
+
+Suponiendo un repositorio existente sin ningún cambio realizado, los pasos usuales de trabajo son los siguientes:
+
+1. Realizar modificaciones (agregar nuevos archivos, borrar archivos, modificar archivos).
+2. Los cambios anteriores aparecen en el área de trabajo, para pasarlos al "staging area" usan los comandos:
+   1. `git add <archivo>` para agregar archivos nuevos o modificaciones al "staging area".
+   2. `git rm <archivo>` para agregar/confirmar la eliminación de un archivo al "staging area".
+3. Los cambios en el "staging area" ahora se introducen en el repositorio local mediante el comando `git commit -m <mensaje asociado entre comillas>` (ejemplo: `git commit -m "implementación de función buscar"`).
+4. Para sincronizar nuestros cambios en el repositorio local con el remoto (subir nuestros cambios) se usa el comando `git push`.
+   1. Si había cambios en el repositorio remoto que no teníamos, git va a informar que es necesario hacer un `git pull` para traer dichos cambios.
+   2. Si los cambios remotos y locales se pueden sincronizar automáticamente, solo es necesario re-ejecutar `git push`, sino va a ser necesario elegir manualmente que cambios queremos dejar (eso se va a realizar en cada archivo para el cual git reporte que es necesario hacerlo) y luego realizar nuevamente los pasos *2* y *3*.
+5. Para sincronizar nuestro repositorio local con cambios en el repositorio remoto (bajar cambios remotos) se usa el comando `git pull`.
