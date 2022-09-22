@@ -54,7 +54,13 @@ Cuando sea necesario definir el archivo donde van a guardar la clave pueden no e
 
 Ahora necesitan iniciar el agente ssh mediante el comando `eval "$(ssh-agent -s)"`. Este paso puede variar según el OS, revisen el link anterior que ofrece más información.
 
-Luego van a agregar la clave generada al agente usando el comando `ssh-add <ruta clave privada>` por ejemplo `ssh-add ~/.ssh/id_ed25519`.
+Luego de generar las claves, por ejemplo `~/.ssh/id_ed25519` y `~/.ssh/id_ed25519.pub`, van a crear o modificar el archivo `~/.ssh/config` Y agregar lo siguiente:
+
+```
+Host github.com
+  HostName github.com
+  IdentityFile ~/.ssh/id_ed25519
+```
 
 Para terminar van a tener que copiar la clave pública en su cuenta de GitHub, primer van a tener que abrir la clave pública `~/.ssh/id_ed25519.pub` (siguiendo el ejemplo anterior). Pueden usar _cat_ en la terminal si están en Linux/Unix, _nano_ en la terminal de Mac OS X, o algún editor de texto, se recomienda uno que muestre el texto verbatim, [Notepad++](https://notepad-plus-plus.org/) es una muy buena opción para Windows, gedit es una buena opción particularmente en _Ubuntu_, y [Atom](https://atom.io/) es una buena opción multiplataforma. Con la clave pública copiada van a ir a su cuenta de GitHub _Settings -> SSH and GPG keys_ y van a crear una nueva clave ssh, dándole un nombre significativo como _ubuntu@notebook_ y copiando la clave pública en el campo correspondiente.
 
