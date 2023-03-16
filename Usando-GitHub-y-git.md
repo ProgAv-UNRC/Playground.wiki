@@ -19,7 +19,7 @@ Una vez que hayan creado un repositorio, o haya un repositorio con el que quiera
 Si utilizan el URL marcado como _HTTPS_, el comando para clonar va a ser:
 
 ```
-git clone https://github.com/EstructurasUNRC/Playground.git
+git clone https://github.com/ProgAv-UNRC/Playground.git
 ```
 
 En este caso, git va a pedir un usuario y una contraseña, y van a tener que usar los de su cuenta de GitHub. Sin embargo, hace Octubre del 2021, GitHub ya no acepta el uso de la contraseña para su uso fuera de la web, en cambio es necesario usar un _Personal Access Token_.
@@ -41,7 +41,7 @@ Finalmente, el token generado lo van a usar en el campo de contraseña cuando gi
 Si utilizan el URL marcado como _SSH_, el comando para clonar va a ser:
 
 ```
-git clone git@github.com:EstructurasUNRC/Playground.git
+git clone git@github.com:ProgAv-UNRC/Playground.git
 ```
 
 En este caso, git no va a pedir usuario y contraseña, sino que va a buscar una clave ssh privada que se corresponda con la clave ssh pública que tienen en su cuenta de GitHub. Como aún no han configurado ninguna, [el siguiente paso es hacerlo](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).
