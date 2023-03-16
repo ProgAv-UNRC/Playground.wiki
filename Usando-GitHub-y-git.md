@@ -10,7 +10,7 @@ GitHub es un servicio _Freemium_, eso quiere decir que es posible usarlo de mane
 
 ## Acceso a un repositorio GitHub mediante git
 
-Una vez que hayan creado un repositorio, o haya un repositorio con el que quieran trabajar, van a tener dos formas posibles de usarlo mediante git, https o ssh. Dentro de un repositorio GitHub, por ejemplo el [repositorio de la materia](https://github.com/EstructurasUNRC/Playground), van a ver un botón que dice "Code" que al pulsarlo les va a ofrecer distintas opciones para clonar el repositorio y poder trabajar con el mismo, las opciones principales y más utilizadas son _HTTPS_ y _SSH_, al seleccionar una o la otra van a obtener un URL.
+Una vez que hayan creado un repositorio, o haya un repositorio con el que quieran trabajar, van a tener dos formas posibles de usarlo mediante git, https o ssh. Dentro de un repositorio GitHub, van a ver un botón que dice "Code" que al pulsarlo les va a ofrecer distintas opciones para clonar el repositorio y poder trabajar con el mismo, las opciones principales y más utilizadas son _HTTPS_ y _SSH_, al seleccionar una o la otra van a obtener un URL.
 
 ![Screenshot from 2022-03-14 18-50-25](https://user-images.githubusercontent.com/4238210/158267247-6ce8a51c-6f43-40ee-b26f-b19fa6c0bc63.png)
 
